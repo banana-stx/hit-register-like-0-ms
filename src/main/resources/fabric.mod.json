@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hitflow",
+  "version": "${version}",
+  "name": "HitFlow",
+  "description": "Client-side hit latency polish: your click sends the attack immediately instead of waiting for the next client tick, plus instant hurt-flash feedback. One click is one attack; no automation.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hitflow.HitFlowClient"]
+  },
+  "mixins": ["hitflow.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
